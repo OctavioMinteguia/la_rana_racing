@@ -77,8 +77,6 @@ export default function Hero() {
           {/* Separator */}
           <div className="animate-fade-in-up-delay-2 flex items-center gap-4 mb-6">
             <div className="h-px w-8 bg-white/30" />
-            <div className="h-3 w-3 checkered-bw opacity-80" />
-            <div className="h-px w-8 bg-white/30" />
             <p
               className="text-gray-300 text-base sm:text-xl font-semibold uppercase tracking-widest"
               style={{ fontFamily: "var(--font-rajdhani)" }}

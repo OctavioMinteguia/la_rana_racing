@@ -18,6 +18,11 @@ export const metadata: Metadata = {
   title: "La Rana Racing | Equipo de Karting",
   description:
     "Equipo profesional de karting. Formación de pilotos, preparación de karts y gestión de temporadas completas.",
+  icons: {
+    icon: "/images/logo-rana-transparent.png",
+    shortcut: "/images/logo-rana-transparent.png",
+    apple: "/images/logo-rana-transparent.png",
+  },
 };
 
 export default function RootLayout({

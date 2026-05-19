@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
           {/* Brand */}
-          <div>
+          <div className="flex flex-col items-center md:items-start text-center md:text-left">
             <Image
               src="/images/logo-rana-transparent.png"
               alt="La Rana Racing"
@@ -30,7 +30,7 @@ export default function Footer() {
           </div>
 
           {/* Links */}
-          <div>
+          <div className="flex flex-col items-center md:items-start text-center md:text-left">
             <p
               className="text-xs text-gray-400 uppercase tracking-[0.3em] font-semibold mb-4"
               style={{ fontFamily: "var(--font-rajdhani)" }}
@@ -58,7 +58,7 @@ export default function Footer() {
           </div>
 
           {/* Social */}
-          <div>
+          <div className="flex flex-col items-center md:items-start">
             <p
               className="text-xs text-gray-400 uppercase tracking-[0.3em] font-semibold mb-4"
               style={{ fontFamily: "var(--font-rajdhani)" }}
