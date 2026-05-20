@@ -92,7 +92,7 @@ export default function Services() {
                 {s.title}
               </h3>
               <p
-                className="text-gray-500 text-sm leading-relaxed group-hover:text-gray-400 transition-colors"
+                className="text-gray-200 text-sm leading-relaxed"
                 style={{ fontFamily: "var(--font-rajdhani)" }}
               >
                 {s.description}

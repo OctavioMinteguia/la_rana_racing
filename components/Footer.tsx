@@ -20,7 +20,7 @@ export default function Footer() {
               className="object-contain mb-4"
             />
             <p
-              className="text-gray-500 text-sm leading-relaxed"
+              className="text-gray-200 text-sm leading-relaxed"
               style={{ fontFamily: "var(--font-rajdhani)" }}
             >
               Equipo de karting profesional.
@@ -32,7 +32,7 @@ export default function Footer() {
           {/* Links */}
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
             <p
-              className="text-xs text-gray-400 uppercase tracking-[0.3em] font-semibold mb-4"
+              className="text-xs text-gray-200 uppercase tracking-[0.3em] font-semibold mb-4"
               style={{ fontFamily: "var(--font-rajdhani)" }}
             >
               Navegación
@@ -47,7 +47,7 @@ export default function Footer() {
                 <li key={l.href}>
                   <a
                     href={l.href}
-                    className="text-gray-500 hover:text-green-400 transition-colors text-sm uppercase tracking-wider"
+                    className="text-gray-200 hover:text-green-400 transition-colors text-sm uppercase tracking-wider"
                     style={{ fontFamily: "var(--font-rajdhani)" }}
                   >
                     {l.label}
@@ -60,7 +60,7 @@ export default function Footer() {
           {/* Social */}
           <div className="flex flex-col items-center md:items-start">
             <p
-              className="text-xs text-gray-400 uppercase tracking-[0.3em] font-semibold mb-4"
+              className="text-xs text-gray-200 uppercase tracking-[0.3em] font-semibold mb-4"
               style={{ fontFamily: "var(--font-rajdhani)" }}
             >
               Seguinos
@@ -102,7 +102,7 @@ export default function Footer() {
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
           <p
-            className="text-gray-600 text-xs uppercase tracking-widest"
+            className="text-gray-200 text-xs uppercase tracking-widest"
             style={{ fontFamily: "var(--font-rajdhani)" }}
           >
             © {new Date().getFullYear()} La Rana Racing. Todos los derechos reservados.

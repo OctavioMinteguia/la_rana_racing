@@ -87,7 +87,7 @@ export default function Hero() {
 
           {/* Description */}
           <p
-            className="animate-fade-in-up-delay-2 text-gray-400 text-lg sm:text-xl leading-relaxed max-w-xl mb-10"
+            className="animate-fade-in-up-delay-2 text-gray-200 text-lg sm:text-xl leading-relaxed max-w-xl mb-10"
             style={{ fontFamily: "var(--font-rajdhani)" }}
           >
             Formamos los pilotos del mañana. Si querés competir al más alto

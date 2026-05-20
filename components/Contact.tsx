@@ -33,7 +33,7 @@ export default function Contact() {
               <span className="text-green-500">TU CARRERA</span>
             </h2>
             <p
-              className="text-gray-400 text-base sm:text-lg leading-relaxed mb-10"
+              className="text-gray-200 text-base sm:text-lg leading-relaxed mb-10"
               style={{ fontFamily: "var(--font-rajdhani)" }}
             >
               Completá el formulario y te vamos a contactar por WhatsApp a la
@@ -54,7 +54,7 @@ export default function Contact() {
                 </svg>
               </div>
               <div>
-                <p className="text-xs text-gray-500 uppercase tracking-widest mb-0.5" style={{ fontFamily: "var(--font-rajdhani)" }}>
+                <p className="text-xs text-gray-200 uppercase tracking-widest mb-0.5" style={{ fontFamily: "var(--font-rajdhani)" }}>
                   WhatsApp directo
                 </p>
                 <p className="text-white font-bold text-base" style={{ fontFamily: "var(--font-rajdhani)" }}>
@@ -76,7 +76,7 @@ export default function Contact() {
             <div className="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-red-600 to-transparent" />
 
             <div>
-              <label htmlFor="name" className="block text-xs text-gray-400 uppercase tracking-widest mb-2" style={{ fontFamily: "var(--font-rajdhani)" }}>
+              <label htmlFor="name" className="block text-xs text-gray-200 uppercase tracking-widest mb-2" style={{ fontFamily: "var(--font-rajdhani)" }}>
                 Nombre *
               </label>
               <input
@@ -92,7 +92,7 @@ export default function Contact() {
             </div>
 
             <div>
-              <label htmlFor="phone" className="block text-xs text-gray-400 uppercase tracking-widest mb-2" style={{ fontFamily: "var(--font-rajdhani)" }}>
+              <label htmlFor="phone" className="block text-xs text-gray-200 uppercase tracking-widest mb-2" style={{ fontFamily: "var(--font-rajdhani)" }}>
                 Teléfono (opcional)
               </label>
               <input
@@ -107,7 +107,7 @@ export default function Contact() {
             </div>
 
             <div>
-              <label htmlFor="message" className="block text-xs text-gray-400 uppercase tracking-widest mb-2" style={{ fontFamily: "var(--font-rajdhani)" }}>
+              <label htmlFor="message" className="block text-xs text-gray-200 uppercase tracking-widest mb-2" style={{ fontFamily: "var(--font-rajdhani)" }}>
                 Mensaje *
               </label>
               <textarea
@@ -133,7 +133,7 @@ export default function Contact() {
               Enviar por WhatsApp
             </button>
 
-            <p className="text-center text-gray-600 text-xs" style={{ fontFamily: "var(--font-rajdhani)" }}>
+            <p className="text-center text-gray-200 text-xs" style={{ fontFamily: "var(--font-rajdhani)" }}>
               Al enviar, se abrirá WhatsApp con tu mensaje pre-cargado.
             </p>
           </form>

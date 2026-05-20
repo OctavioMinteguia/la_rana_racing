@@ -37,7 +37,7 @@ export default function About() {
               <span className="text-green-500">EL KARTING</span>
             </h2>
             <div
-              className="space-y-4 text-gray-400 text-base sm:text-lg leading-relaxed mb-10"
+              className="space-y-4 text-gray-200 text-base sm:text-lg leading-relaxed mb-10"
               style={{ fontFamily: "var(--font-rajdhani)" }}
             >
               <p>

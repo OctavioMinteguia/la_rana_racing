@@ -35,7 +35,7 @@ export default function Stats() {
                   {s.value}
                 </div>
                 <div
-                  className="text-gray-400 text-sm uppercase tracking-widest font-semibold"
+                  className="text-gray-200 text-sm uppercase tracking-widest font-semibold"
                   style={{ fontFamily: "var(--font-rajdhani)" }}
                 >
                   {s.label}
