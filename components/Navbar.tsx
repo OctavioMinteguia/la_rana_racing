@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 
-const WA_NUMBER = "5492345404999";
+const WA_NUMBER = "5492346501984";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);

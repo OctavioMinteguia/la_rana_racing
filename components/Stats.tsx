@@ -8,8 +8,13 @@ const stats = [
 export default function Stats() {
   return (
     <>
-      {/* Franja bandera a cuadros */}
-      <div className="checkered h-3 opacity-60" />
+      <div
+        className="checkered-bw h-6"
+        style={{
+          maskImage: "linear-gradient(to bottom, black, transparent)",
+          WebkitMaskImage: "linear-gradient(to bottom, black, transparent)",
+        }}
+      />
 
       <section className="bg-[#111] py-12 border-y border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -41,8 +46,6 @@ export default function Stats() {
         </div>
       </section>
 
-      {/* Franja bandera a cuadros */}
-      <div className="checkered h-3 opacity-60" />
     </>
   );
 }

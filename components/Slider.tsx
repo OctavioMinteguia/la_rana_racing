@@ -79,25 +79,11 @@ export default function Slider() {
             </video>
           )}
 
-          {/* Overlay sutil */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-black/30" />
+          {/* Gradient inferior */}
+          <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-black to-transparent" />
 
-          {/* Caption */}
-          {slide.type === "image" && (
-            <div className="absolute bottom-16 left-8 sm:left-16">
-              <p
-                className="text-white/80 text-sm uppercase tracking-widest"
-                style={{ fontFamily: "var(--font-rajdhani)" }}
-              >
-                {slide.alt}
-              </p>
-            </div>
-          )}
         </div>
       ))}
-
-      {/* Checkered strip top */}
-      <div className="absolute top-0 left-0 right-0 z-20 checkered h-2 opacity-60" />
 
       {/* Flechas */}
       <button
@@ -156,8 +142,6 @@ export default function Slider() {
         </div>
       )}
 
-      {/* Checkered strip bottom */}
-      <div className="absolute bottom-0 left-0 right-0 z-20 checkered h-2 opacity-60" />
     </section>
   );
 }

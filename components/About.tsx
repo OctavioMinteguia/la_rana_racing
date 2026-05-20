@@ -1,9 +1,3 @@
-const stats = [
-  { value: "10+", label: "Años de experiencia", color: "green" },
-  { value: "50+", label: "Pilotos formados", color: "red" },
-  { value: "20+", label: "Campeonatos", color: "green" },
-  { value: "100%", label: "Compromiso", color: "red" },
-];
 
 export default function About() {
   return (
@@ -26,8 +20,7 @@ export default function About() {
             {/* Corner accents — verde y rojo */}
             <div className="absolute -bottom-4 -right-4 w-20 h-20 border-b-2 border-r-2 border-green-500" />
             <div className="absolute -top-4 -left-4 w-20 h-20 border-t-2 border-l-2 border-red-600" />
-            {/* Checkered strip lateral */}
-            <div className="absolute top-0 bottom-0 -left-3 w-3 checkered opacity-50" />
+
           </div>
 
           {/* Content */}
@@ -64,30 +57,6 @@ export default function About() {
               </p>
             </div>
 
-            {/* Stats */}
-            <div className="grid grid-cols-2 gap-6">
-              {stats.map((s) => (
-                <div
-                  key={s.label}
-                  className={s.color === "green" ? "racing-border-green" : "racing-border-red"}
-                >
-                  <div
-                    className={`text-3xl sm:text-4xl font-black ${
-                      s.color === "green" ? "text-green-500" : "text-red-500"
-                    }`}
-                    style={{ fontFamily: "var(--font-orbitron)" }}
-                  >
-                    {s.value}
-                  </div>
-                  <div
-                    className="text-gray-400 text-sm uppercase tracking-wider mt-1"
-                    style={{ fontFamily: "var(--font-rajdhani)" }}
-                  >
-                    {s.label}
-                  </div>
-                </div>
-              ))}
-            </div>
           </div>
         </div>
       </div>

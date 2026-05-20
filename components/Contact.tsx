@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-const WA_NUMBER = "5492345404999";
+const WA_NUMBER = "5492346501984";
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", phone: "", message: "" });
@@ -58,7 +58,7 @@ export default function Contact() {
                   WhatsApp directo
                 </p>
                 <p className="text-white font-bold text-base" style={{ fontFamily: "var(--font-rajdhani)" }}>
-                  +54 9 2345 404 999
+                  +54 9 2346 501 984
                 </p>
               </div>
               <svg className="w-4 h-4 text-gray-600 group-hover:text-green-500 ml-auto transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">

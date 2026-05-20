@@ -6,7 +6,7 @@ const services = [
           d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
       </svg>
     ),
-    title: "Coaching Profesional",
+    title: "TELEMETRÍA y ANÁLISIS DE DATOS",
     description: "Entrenamiento personalizado con pilotos y técnicos experimentados. Analizamos tu estilo de conducción y trabajamos en tus puntos débiles para que llegues al podio.",
     accent: "green",
   },
@@ -19,7 +19,7 @@ const services = [
       </svg>
     ),
     title: "Preparación de Kart",
-    description: "Setup técnico completo de tu kart. Reglaje de chasis, afinación de motor y configuración aerodinámica para que tu máquina responda al 100% en cada pista.",
+    description: "Preparación completa de kart. Puesta a punto de chasis, preparación de motor y atención en pista para que tu máquina responda al 100% en cada circuito.",
     accent: "red",
   },
   {
@@ -30,7 +30,7 @@ const services = [
       </svg>
     ),
     title: "Gestión de Temporada",
-    description: "Planificamos y gestionamos tu temporada completa: inscripciones, logística, fechas de competencia y análisis de resultados para maximizar tu rendimiento.",
+    description: "Planificamos y gestionamos tu temporada completa: logística, preparación, armado y análisis de resultados para maximizar tu rendimiento.",
     accent: "green",
   },
   {
@@ -40,7 +40,7 @@ const services = [
       </svg>
     ),
     title: "Desarrollo de Pilotos",
-    description: "Programa de desarrollo para jóvenes promesas. Detectamos el talento desde temprana edad y los acompañamos con un plan de carrera a largo plazo.",
+    description: "Programa de desarrollo para jóvenes promesas. Con ayuda de adquisición de datos trabajamos en tu desarrollo para mejorar el desempeño en pista y acompañamos con un plan de carrera a largo plazo.",
     accent: "red",
   },
 ];

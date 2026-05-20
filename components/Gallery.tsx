@@ -7,14 +7,6 @@ const images = [
   { src: "/images/0ab11f6e-6c6f-4f36-b63c-e1a44760b16e.jpg",   alt: "Formación en pista",              span: "col-span-2" },
 ];
 
-const gradients = [
-  "from-green-900/40 to-black",
-  "from-red-900/30 to-black",
-  "from-black to-green-900/30",
-  "from-black to-red-900/30",
-  "from-green-900/30 to-black",
-  "from-red-900/40 to-black",
-];
 
 export default function Gallery() {
   return (
@@ -49,30 +41,12 @@ export default function Gallery() {
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
                   style={{ backgroundImage: `url('${img.src}')` }}
                 />
-                <div className={`absolute inset-0 bg-gradient-to-br ${gradients[i]} flex items-center justify-center`}>
-                  <span
-                    className="text-white/5 font-black text-4xl"
-                    style={{ fontFamily: "var(--font-orbitron)" }}
-                  >
-                    LRR
-                  </span>
-                </div>
-
                 {/* Hover border — alterna verde/rojo */}
                 <div
                   className={`absolute inset-0 border opacity-0 group-hover:opacity-100 transition-all duration-300 ${
                     i % 2 === 0 ? "border-green-500/40" : "border-red-600/40"
                   }`}
                 />
-                {/* Caption */}
-                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
-                  <p
-                    className="text-white text-sm font-semibold uppercase tracking-wider"
-                    style={{ fontFamily: "var(--font-rajdhani)" }}
-                  >
-                    {img.alt}
-                  </p>
-                </div>
               </div>
             ))}
           </div>

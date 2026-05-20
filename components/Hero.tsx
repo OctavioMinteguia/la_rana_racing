@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-const WA_NUMBER = "5492345404999";
+const WA_NUMBER = "5492346501984";
 
 const speedLines = [
   { top: "20%", delay: "0s", duration: "3.5s" },
